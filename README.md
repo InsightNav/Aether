@@ -48,8 +48,7 @@ The project is designed to demonstrate API integration, clean architecture, and 
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/your-username/aether.git
-cd aether
+git clone https://github.com/InsightNav/Aether
 pip install -r requirements.txt
 ```
 ---
